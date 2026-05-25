@@ -11,4 +11,5 @@ class AppRoutes {
   static const verificationResetPasswordCodePage =
       '/verificationresetpasswordcodepage';
   static const resetPasswordPage = '/resetpasswordpage';
+  static const subscriptions = '/subscriptions';
 }

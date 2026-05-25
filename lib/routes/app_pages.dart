@@ -11,6 +11,7 @@ import 'package:damasauction/views/homescreen/homescreen.dart';
 import 'package:damasauction/views/languages/language_selection_screen.dart';
 import 'package:damasauction/views/more/more.dart';
 import 'package:damasauction/views/splash/spalsh_screen.dart';
+import 'package:damasauction/views/subscription/subscriptions_page.dart';
 import 'package:get/get_navigation/src/routes/get_route.dart';
 
 class AppPages {
@@ -49,6 +50,7 @@ class AppPages {
         name: '/verificationresetpasswordcodepage',
         page: () => VerificationResetPasswordCodePage()),
     GetPage(name: '/resetpasswordpage', page: () => ResetPasswordPage()),
+    GetPage(name: '/subscriptions', page: () => SubscriptionsPage()),
     // GetPage(name: '/profile', page: () => ProfilePage()),
     // GetPage(name: '/editprofile', page: () => EditInfoPage()),
     // GetPage(name: '/bidding', page: () => BiddingPage()),
