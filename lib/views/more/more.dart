@@ -1,4 +1,5 @@
 import 'package:damasauction/views/languages/language.dart';
+import 'package:damasauction/views/subscription/subscriptions_page.dart';
 import 'package:damasauction/widgets/more/more_divider.dart';
 import 'package:damasauction/widgets/more/more_element.dart';
 import 'package:damasauction/widgets/more/more_section.dart';
@@ -91,6 +92,14 @@ class MorePage extends StatelessWidget {
                   iconColor: const Color(0xffCE77E0),
                   onTap: () {
                     // Add your onTap action here
+                  },
+                ),
+                MoreElement(
+                  title: 'subscriptions'.tr,
+                  icon: Icons.card_membership,
+                  iconColor: const Color(0xff34A7D7),
+                  onTap: () {
+                    Get.to(() => SubscriptionsPage());
                   },
                 ),
                 MoreElement(
